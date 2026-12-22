@@ -75,6 +75,37 @@ class PortableSmokeTests(unittest.TestCase):
     def assert_success(self, result):
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
+    def test_clipped_form_keeps_each_image_at_the_pdf_bounds(self):
+        # Hidden text before a cropped form can change the image block IDs.
+        source = fitz.open()
+        page = source.new_page(width=420, height=480)
+        page.insert_text((20, 28), "Outside crop", fontsize=12)
+        page.insert_text((40, 115), "Inside crop", fontsize=12.23)
+        for x, width, color in [(40, 17, "red"), (170, 23, "blue")]:
+            buffer = BytesIO()
+            Image.new("RGB", (width, 15), color).save(buffer, format="PNG")
+            page.insert_image(fitz.Rect(x, 140, x + 96, 218), stream=buffer.getvalue(),
+                              keep_proportion=False)
+        crop = fitz.open()
+        dst = crop.new_page(width=300, height=220)
+        dst.show_pdf_page(dst.rect, source, 0, clip=fitz.Rect(20, 80, 320, 300))
+        pdf = self.root / "cropped.pdf"
+        crop.save(pdf)
+        crop.close()
+        source.close()
+        work = self.root / "clipped-build"
+        output = self.root / "deliver" / "cropped.pptx"
+        self.assert_success(invoke("build", "--input", pdf, "--work-dir", work,
+                                   "--output", output))
+        index = json.loads((work / "object_index.json").read_text())
+        boxes = sorted(r["bbox"] for r in index if r["kind"] == "image")
+        self.assertEqual([[round(v) for v in box] for box in boxes],
+                         [[20, 60, 116, 138], [150, 60, 246, 138]])
+        visible = [r for r in index if r["kind"] == "text" and r["text"] == "Inside crop"]
+        self.assertEqual(len(visible), 1)
+        self.assertAlmostEqual(visible[0]["source_size_pt"], 12.23, places=2)
+        self.assertEqual(visible[0]["size_pt"], 12)
+
     def test_doctor_and_inspect_use_the_public_cli(self):
         # Catches undocumented dependencies and an inspect path tied to old files.
         self.assert_success(invoke("doctor"))

@@ -39,8 +39,8 @@ const result=await finalizePresentation({
   pythonExecutable:process.env.CODEX_PRIMARY_RUNTIME_PYTHON??process.env.PDF_PPT_PYTHON??'python3',
   integrityValidatorPath:path.join(skill,'container_tools','inspect_presentation_package_integrity.py'),
   layoutValidatorPath:path.join(skill,'container_tools','inspect_presentation_layout_geometry.py'),
-  layoutArgs:['--expected-slide-size-emu',dim.expectedEmu,'--validate-heading-fit','--approved-dense-slide','1','--approved-icon-slide','1'],
-  explicitTotalSlideCount:1,requiredNativeTableOwnerSlides:[],requiredNativeChartOwnerSlides:[],
+  layoutArgs:['--expected-slide-size-emu',dim.expectedEmu,'--validate-bullet-geometry'],
+  requestedSlideCount:1,requiredNativeTableOwnerSlides:[],requiredNativeChartOwnerSlides:[],
   fontPolicy:{basis:'design',families},verifyArtifactToolImport:true,
   receiptPath:path.join(work,'finalization.json'),
 });

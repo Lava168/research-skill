@@ -190,8 +190,9 @@ async function build(workDir, configFile) {
     const b = box(rec.bbox, 'text.bbox'), panel = panelFor(rec);
     const bold = /Bold|Blk|Extrabold/i.test(rec.font ?? '') || Boolean(rec.flags & 16);
     const italic = /(?:-It$|Italic|Oblique)/i.test(rec.font ?? '') || Boolean(rec.flags & 2);
-    const family = textFamily(rec), size = finite(rec.font_size, 'text.font_size') * PT_TO_PX;
-    if (size <= 0) throw new Error('text.font_size must be positive.');
+    const family = textFamily(rec), sourcePt = finite(rec.font_size, 'text.font_size');
+    const size = Math.max(0.5, Math.round(sourcePt * 2) / 2) * PT_TO_PX;
+    if (sourcePt <= 0) throw new Error('text.font_size must be positive.');
     const text = String(rec.text ?? '');
     ctx.font = `${italic ? 'italic ' : ''}${bold ? 'bold ' : ''}${size}px ${JSON.stringify(family)}`;
     const measured = ctx.measureText(text).width, count = Array.from(text).length;
@@ -214,7 +215,7 @@ async function build(workDir, configFile) {
     const shape = slide.shapes.add({name, geometry: 'textbox', position: {left: cx - w / 2, top: cy - h / 2, width: w, height: h, rotation: angle * 180 / Math.PI}, fill: 'none', line: NONE});
     shape.text = [[{run: text, style: {typeface: family, fontSize: `${size}px`, bold, italic, characterSpacing: spacing, color: rec.color ?? '#000000'}}]];
     shape.text.style = {typeface: family, fontSize: size, bold, italic, color: rec.color ?? '#000000', wrap: 'none', autoFit: 'none', insets: 0, alignment: 'left', verticalAlignment: 'top', lineSpacing: 1};
-    index.push({id: shape.id, name, panel, kind: 'text', text, bbox: b, baseline: rec.origin, rotation: angle * 180 / Math.PI, size_pt: rec.font_size, font: family, source_font: rec.font, text_adjustment_pt: delta, text_opacity: opacity(rec.opacity, `text ${name} opacity`), seqno: rec.seqno, draw_suborder: rec.draw_suborder, z_index: index.length});
+    index.push({id: shape.id, name, panel, kind: 'text', text, bbox: b, baseline: rec.origin, rotation: angle * 180 / Math.PI, size_pt: size / PT_TO_PX, source_size_pt: sourcePt, font: family, source_font: rec.font, text_adjustment_pt: delta, text_opacity: opacity(rec.opacity, `text ${name} opacity`), seqno: rec.seqno, draw_suborder: rec.draw_suborder, z_index: index.length});
   }
   async function addGraphic(rec) {
     const b = box(rec.bbox, 'graphic.bbox'), panel = panelFor(rec);
@@ -225,7 +226,7 @@ async function build(workDir, configFile) {
       if (!rec.path) throw new Error(`Image ${rec.name ?? name} has no path.`);
       const bytes = await fs.readFile(path.resolve(workDir, rec.path));
       const description = String(rec.name ?? name);
-      const image = slide.images.add({blob: bytes, contentType: rec.content_type ?? 'image/png', alt: description, fit: 'contain', position: {left: b[0] * PT_TO_PX, top: b[1] * PT_TO_PX, width: (b[2] - b[0]) * PT_TO_PX, height: (b[3] - b[1]) * PT_TO_PX}});
+      const image = slide.images.add({blob: bytes, contentType: rec.content_type ?? 'image/png', alt: description, position: {left: b[0] * PT_TO_PX, top: b[1] * PT_TO_PX, width: (b[2] - b[0]) * PT_TO_PX, height: (b[3] - b[1]) * PT_TO_PX}});
       index.push({id: image.id, name, pptx_name: `${name}_${description}`, panel, kind: 'image', description, bbox: b, placement_opacity: opacity(rec.placement_opacity, `image ${description} placement_opacity`), seqno: rec.seqno, draw_suborder: rec.draw_suborder, z_index: index.length});
     } else {
       const w = Math.max((b[2] - b[0]) * PT_TO_PX, 0.001), h = Math.max((b[3] - b[1]) * PT_TO_PX, 0.001);
@@ -248,8 +249,8 @@ async function build(workDir, configFile) {
   const names = index.map(rec => rec.name);
   if (new Set(names).size !== names.length) throw new Error('Object names are not unique. Supply unique source object names.');
   const sourceHash = data.page.source_sha256 ?? config.source?.sha256;
-  slide.speakerNotes.text = `Reconstructed from PDF page ${data.page.page_number ?? 1}.${sourceHash ? ` Source SHA-256: ${sourceHash}.` : ''} ` +
-    'Text and supported paths remain editable; embedded images remain raster images. Candidate requires rendered visual review.';
+  slide.speakerNotes.text = config.speaker_notes ?? (`Reconstructed from PDF page ${data.page.page_number ?? 1}.${sourceHash ? ` Source SHA-256: ${sourceHash}.` : ''} ` +
+    'Text and supported paths remain editable; embedded images remain raster images. Check the result against the source before reuse.');
   const dimensions = {width, height, width_pt: widthPt, height_pt: heightPt, expectedEmu: `${Math.round(widthPt * PT_TO_EMU)},${Math.round(heightPt * PT_TO_EMU)}`};
   const counts = Object.fromEntries(['text', 'vector', 'image'].map(kind => [kind, index.filter(rec => rec.kind === kind).length]));
   const report = {slides: 1, width, height, objects: index.length, ...counts, text_layering: layering, fonts: fontReport, warnings,

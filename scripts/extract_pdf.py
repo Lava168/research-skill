@@ -641,7 +641,23 @@ class Extractor:
             if self.covered_region(bbox):
                 excluded.append({"seqno": seqno, "original_xref": xref, "bbox": list(bbox)})
                 continue
+            # Text outside a clipped PDF Form can shift block numbers without
+            # moving a single image. Match the actual paint before decoding.
+            def same_paint(b):
+                return (b and b["width"] == info["width"] and b["height"] == info["height"]
+                        and all(abs(a - c) < 0.01 for a, c in zip(b["bbox"], info["bbox"]))
+                        and all(abs(a - c) < 0.01 for a, c in zip(b["transform"], info["transform"])))
             block = blocks.get(info["number"])
+            if not same_paint(block):
+                matches = [b for b in blocks.values() if same_paint(b)]
+                if len(matches) > 1:
+                    matches = [b for b in matches if
+                               fitz.Pixmap(b["image"]).digest == info.get("digest")]
+                if len(matches) > 1 and any((b["image"], b.get("mask")) !=
+                                            (matches[0]["image"], matches[0].get("mask"))
+                                           for b in matches[1:]):
+                    raise ExtractionError("Ambiguous image layers at the same position")
+                block = matches[0] if matches else None
             if not block or not block.get("image"):
                 self.issue("missing_decoded_image", "The image inventory contains no decodable source pixels.",
                            unsupported=True, seqno=seqno, xref=xref)
