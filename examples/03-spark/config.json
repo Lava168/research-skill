@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "background": "#FFFFFF",
+  "panels": {
+    "a": {
+      "name": "Idea generation",
+      "bbox": [
+        0,
+        0,
+        906,
+        306
+      ]
+    },
+    "b": {
+      "name": "Second use case",
+      "bbox": [
+        908,
+        0,
+        1120,
+        306
+      ]
+    },
+    "c": {
+      "name": "Iterations",
+      "bbox": [
+        0,
+        307,
+        453,
+        560
+      ]
+    },
+    "d": {
+      "name": "Ideas by group",
+      "bbox": [
+        454,
+        307,
+        711,
+        560
+      ]
+    },
+    "e": {
+      "name": "Idea counts",
+      "bbox": [
+        713,
+        307,
+        1120,
+        560
+      ]
+    },
+    "f": {
+      "name": "Implementation",
+      "bbox": [
+        0,
+        561,
+        426,
+        868
+      ]
+    },
+    "g": {
+      "name": "Verification",
+      "bbox": [
+        427,
+        561,
+        1120,
+        868
+      ]
+    }
+  },
+  "raster_regions": [],
+  "images": {},
+  "text": {
+    "baseline_factor": 0.994,
+    "font_map": [
+      {
+        "pattern": "Harding|Times|Georgia|Cambria",
+        "family": "Times New Roman"
+      },
+      {
+        "pattern": ".*",
+        "family": "Arial"
+      }
+    ],
+    "adjustments": []
+  },
+  "speaker_notes": "Trost et al. An agentic framework for autonomous scientific discovery in cancer pathology. Nature Medicine (2026), Fig. 2.\nhttps://www.nature.com/articles/s41591-026-04357-y/figures/2\nhttps://doi.org/10.1038/s41591-026-04357-y\n© The Author(s) 2026. CC BY 4.0. https://creativecommons.org/licenses/by/4.0/\nFigure extracted from the article, cropped and resized. The accompanying PowerPoint reconstructs the figure with editable text and vector paths. Layout and fonts may differ."
+}

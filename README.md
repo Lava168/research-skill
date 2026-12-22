@@ -1,24 +1,42 @@
-# PDF 科研图转可编辑 PowerPoint
+# 科研插图解构 · PDF → 可编辑 PowerPoint
 
-把一页 PDF 拆成与原页同尺寸的 PowerPoint。可选中的文字会转成文本框，矢量线条、箭头和色块会转成可编辑形状，照片会单独嵌入。可按区域命名和分组，方便把某个面板复制到汇报中。
+把论文插图拆成能单独修改的文字、矢量形状和图片。下面三张动图对照了论文原图和实际编辑后的 PPT 局部。**下载的 PPT 每份只有一页，保留原图文字，不含演示选框和额外说明。**
 
-**先试用**　[下载流程图 PPTX](examples/01-workflow/editable.pptx?raw=true) · [查看原始 PDF](examples/01-workflow/input.pdf) · [查看分组配置](examples/01-workflow/config.json)
+## 01　肿瘤学智能体的工具选择
 
-![横版工作流示例](examples/01-workflow/preview.png)
+Ferber et al. · *Nature Cancer* (2025) · [Fig. 1](https://www.nature.com/articles/s43018-025-00991-6/figures/1)
 
-## 三个可复现示例
+![肿瘤学智能体的工具选择，改写工具名、切换底色，再单独缩放终端图标。](examples/01-oncology/edit.gif)
 
-所有示例均使用自制图形或模拟数据。每个目录均包含输入 PDF、配置、可编辑 PPTX 和渲染预览。下载成品只需支持 PPTX 的演示软件。
+76 个文本框、124 个矢量形状、16 张图片。改写工具名、切换底色，再单独缩放终端图标。
 
-| 示例 | 可尝试的编辑 | 文件 |
-| --- | --- | --- |
-| [01 横版流程图](examples/01-workflow) | 改写步骤名称，调整反馈回路的颜色。包含 11 个文本框与 17 个矢量对象。 | [PDF](examples/01-workflow/input.pdf) · [PPTX](examples/01-workflow/editable.pptx?raw=true) |
-| [02 竖版曲线与热图](examples/02-portrait) | 调整采样点、曲线或任一热图色块。包含 15 个文本框与 79 个矢量对象。 | [PDF](examples/02-portrait/input.pdf) · [PPTX](examples/02-portrait/editable.pptx?raw=true) |
-| [03 图片与轨迹](examples/03-mixed) | 单独替换一帧图片，保留标记圈、帧名和轨迹。包含 3 张独立图片、6 个文本框与 7 个矢量对象。 | [PDF](examples/03-mixed/input.pdf) · [PPTX](examples/03-mixed/editable.pptx?raw=true) |
+**[下载 PPTX](examples/01-oncology/editable.pptx?raw=true)**　[查看全图](examples/01-oncology/preview.png)　[输入 PDF](examples/01-oncology/input.pdf)　[解构步骤](examples/01-oncology/)
 
-<img src="examples/02-portrait/preview.png" width="31%" alt="竖版热图和曲线"> <img src="examples/03-mixed/preview.png" width="65%" alt="独立图片和轨迹">
+## 02　OpenScientist 的验证流程
 
-在 PowerPoint 中先点选一组，再点击组内的元素。也可以在“选择窗格”展开分组，或使用“取消组合”。修改矢量轮廓时，使用“编辑顶点”。
+Roberts et al. · *Nature Medicine* (2026) · [Extended Data Fig. 3](https://www.nature.com/articles/s41591-026-04808-6/figures/8)
+
+![OpenScientist 的验证流程，把 Output 改为“验证结果”，再分别调整背景和对勾的颜色。](examples/02-openscientist/edit.gif)
+
+95 个文本框、139 个矢量形状。把 Output 改为“验证结果”，再分别调整背景和对勾的颜色。
+
+**[下载 PPTX](examples/02-openscientist/editable.pptx?raw=true)**　[查看全图](examples/02-openscientist/preview.png)　[输入 PDF](examples/02-openscientist/input.pdf)　[解构步骤](examples/02-openscientist/)
+
+## 03　SPARK 的分组统计图
+
+Trost et al. · *Nature Medicine* (2026) · [Fig. 2](https://www.nature.com/articles/s41591-026-04357-y/figures/2)
+
+![SPARK 的分组统计图，换掉两组标签，分别给总数和表头着色，保留原始数值。](examples/03-spark/edit.gif)
+
+273 个文本框、227 个矢量形状、8 张图片。换掉两组标签，分别给总数和表头着色，保留原始数值。
+
+**[下载 PPTX](examples/03-spark/editable.pptx?raw=true)**　[查看全图](examples/03-spark/preview.png)　[输入 PDF](examples/03-spark/input.pdf)　[解构步骤](examples/03-spark/)
+
+在 PowerPoint 的“选择窗格”中展开分组，或先点选一组，再点组内的文字、形状或图片。SPARK 图中的部分曲线、柱形和网络在原 PDF 里是位图，可作为图片替换。
+
+## 图源与许可
+
+三张插图由各论文作者以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。原图链接见各例标题下方，完整署名和改动说明见各示例目录与 PPT 备注。图版已裁边、等比缩放并重建，第一例将渐变箭头转成纯色路径。动图用修改前后的实际渲染结果制作，蓝色选框仅用于标示编辑位置。
 
 ## 运行条件
 
@@ -29,12 +47,12 @@
 ```bash
 python3 scripts/convert.py doctor
 python3 scripts/convert.py inspect \
-  --input examples/01-workflow/input.pdf --page 1 \
+  --input examples/01-oncology/input.pdf --page 1 \
   --work-dir work/inspect-01
 python3 scripts/convert.py build \
-  --input examples/01-workflow/input.pdf --page 1 \
-  --config examples/01-workflow/config.json \
-  --work-dir work/build-01 --output results/workflow.pptx --render
+  --input examples/01-oncology/input.pdf --page 1 \
+  --config examples/01-oncology/config.json \
+  --work-dir work/build-01 --output results/oncology.pptx --render
 ```
 
 在 `work/build-01/preview.png` 中检查文字与图片是否对齐。重跑时使用新的工作目录和输出名。每次调用转换一页，大小不同的原图可分别输出，保留各自的宽高比。

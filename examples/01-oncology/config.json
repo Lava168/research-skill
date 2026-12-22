@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "background": "#FFFFFF",
+  "panels": {
+    "a": {
+      "bbox": [
+        0,
+        0,
+        260,
+        501
+      ],
+      "name": "Knowledge"
+    },
+    "b": {
+      "bbox": [
+        260,
+        0,
+        532,
+        501
+      ],
+      "name": "Agent"
+    },
+    "c": {
+      "bbox": [
+        532,
+        0,
+        1120,
+        309
+      ],
+      "name": "Tool selection"
+    },
+    "d": {
+      "bbox": [
+        532,
+        309,
+        1120,
+        501
+      ],
+      "name": "Execution"
+    }
+  },
+  "raster_regions": [],
+  "images": {},
+  "text": {
+    "baseline_factor": 0.994,
+    "font_map": [
+      {
+        "pattern": "Harding|Times|Georgia|Cambria",
+        "family": "Times New Roman"
+      },
+      {
+        "pattern": ".*",
+        "family": "Arial"
+      }
+    ],
+    "adjustments": []
+  },
+  "speaker_notes": "Ferber et al. Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology. Nature Cancer (2025), Fig. 1.\nhttps://www.nature.com/articles/s43018-025-00991-6/figures/1\nhttps://doi.org/10.1038/s43018-025-00991-6\n© The Author(s) 2025. CC BY 4.0. https://creativecommons.org/licenses/by/4.0/\nFigure extracted from the article, cropped and resized. Gradient arrows converted to solid vector paths. The accompanying PowerPoint reconstructs the figure with editable text and vector paths. Layout and fonts may differ."
+}

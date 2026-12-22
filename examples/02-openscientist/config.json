@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "background": "#FFFFFF",
+  "panels": {
+    "a": {
+      "bbox": [
+        0,
+        0,
+        1120,
+        221
+      ],
+      "name": "Discovery"
+    },
+    "b": {
+      "bbox": [
+        0,
+        221,
+        465,
+        543
+      ],
+      "name": "Validation"
+    },
+    "c": {
+      "bbox": [
+        465,
+        221,
+        1120,
+        543
+      ],
+      "name": "Results"
+    },
+    "d": {
+      "bbox": [
+        0,
+        543,
+        610,
+        765
+      ],
+      "name": "Table"
+    },
+    "e": {
+      "bbox": [
+        610,
+        543,
+        1120,
+        765
+      ],
+      "name": "Analysis"
+    }
+  },
+  "raster_regions": [],
+  "images": {},
+  "text": {
+    "baseline_factor": 0.994,
+    "font_map": [
+      {
+        "pattern": "Harding|Times|Georgia|Cambria",
+        "family": "Times New Roman"
+      },
+      {
+        "pattern": ".*",
+        "family": "Arial"
+      }
+    ],
+    "adjustments": []
+  },
+  "speaker_notes": "Roberts et al. An open agentic AI co-scientist for clinical and biomedical discovery. Nature Medicine (2026), Extended Data Fig. 3.\nhttps://www.nature.com/articles/s41591-026-04808-6/figures/8\nhttps://doi.org/10.1038/s41591-026-04808-6\n© The Author(s) 2026. CC BY 4.0. https://creativecommons.org/licenses/by/4.0/\nFigure extracted from the article, cropped and resized. The accompanying PowerPoint reconstructs the figure with editable text and vector paths. Layout and fonts may differ."
+}
