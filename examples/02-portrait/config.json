@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "panels": {
+    "a": {
+      "name": "Trace",
+      "bbox": [
+        16,
+        77,
+        369,
+        277
+      ]
+    },
+    "b": {
+      "name": "Heatmap",
+      "bbox": [
+        16,
+        282,
+        369,
+        552
+      ]
+    }
+  },
+  "speaker_notes": "Synthetic example for research-skill. All labels and paths are individually editable inside the named groups."
+}

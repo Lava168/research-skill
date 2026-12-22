@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "panels": {
+    "a": {
+      "name": "Frame 1",
+      "bbox": [
+        20,
+        80,
+        215,
+        256
+      ]
+    },
+    "b": {
+      "name": "Frame 2",
+      "bbox": [
+        219,
+        80,
+        414,
+        256
+      ]
+    },
+    "c": {
+      "name": "Frame 3",
+      "bbox": [
+        418,
+        80,
+        613,
+        256
+      ]
+    },
+    "d": {
+      "name": "Motion plot",
+      "bbox": [
+        20,
+        264,
+        615,
+        337
+      ]
+    }
+  },
+  "speaker_notes": "Synthetic example for research-skill. All labels and paths are individually editable inside the named groups."
+}

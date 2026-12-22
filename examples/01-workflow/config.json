@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "panels": {
+    "a": {
+      "name": "Input",
+      "bbox": [
+        20,
+        96,
+        164,
+        182
+      ]
+    },
+    "b": {
+      "name": "Planner",
+      "bbox": [
+        199,
+        96,
+        343,
+        182
+      ]
+    },
+    "c": {
+      "name": "Review",
+      "bbox": [
+        378,
+        96,
+        522,
+        182
+      ]
+    },
+    "d": {
+      "name": "Report",
+      "bbox": [
+        557,
+        96,
+        701,
+        182
+      ]
+    },
+    "e": {
+      "name": "Feedback",
+      "bbox": [
+        179,
+        188,
+        534,
+        269
+      ]
+    }
+  },
+  "speaker_notes": "Synthetic example for research-skill. All labels and paths are individually editable inside the named groups."
+}
