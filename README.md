@@ -1,6 +1,8 @@
-# 科研插图解构 · PDF → 可编辑 PowerPoint
+# 科研插图解构 · 可编辑论文案例
 
-把论文插图拆成能单独修改的文字、矢量形状和图片。下面三张动图对照了论文原图和实际编辑后的 PPT 局部。**下载的 PPT 每份只有一页，保留原图文字，不含演示选框和额外说明。**
+把论文插图拆成能单独修改的文字、矢量形状和图片。前 3 例展示论文原图和编辑后的 PowerPoint 局部。**下载的 PPT 每份只有一页，保留原图文字，不含演示选框和额外说明。**
+
+[查看 3 个 MaxGraph 流程图案例](#maxgraph-流程图案例)
 
 ## 01　肿瘤学智能体的工具选择
 
@@ -34,9 +36,43 @@ Trost et al. · *Nature Medicine* (2026) · [Fig. 2](https://www.nature.com/arti
 
 在 PowerPoint 的“选择窗格”中展开分组，或先点选一组，再点组内的文字、形状或图片。SPARK 图中的部分曲线、柱形和网络在原 PDF 里是位图，可作为图片替换。
 
+## MaxGraph 流程图案例
+
+每个案例附一段编辑前后对照、一份 PDF 和可在 MaxGraph 打开的 `.maxflow` 工程。图像位置用自绘矢量示意，原论文插图可从来源链接查看。标题、标注和表格统一使用 Arial。
+
+### 04　Flow4DGS-SLAM · 动静态重建
+
+Wang and Lee · *CVPR* (2026) · [Fig. 2](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Flow4DGS-SLAM_Optical_Flow-Guided_4D_Gaussian_Splatting_SLAM_CVPR_2026_paper.pdf)
+
+![Flow4DGS-SLAM · 动静态重建的编辑前后局部对照](examples/04-flow4dgs-maxgraph/edit.gif)
+
+把动态表达分区换成更短的标题并改用蓝色边框。分区内的示意、曲线和连线保持原位。
+
+**[查看案例 PDF](examples/04-flow4dgs-maxgraph/case.pdf)**　[下载 MaxGraph 工程](examples/04-flow4dgs-maxgraph/editable.maxflow?raw=true)　[案例说明](examples/04-flow4dgs-maxgraph/)
+
+### 05　RadFabric · 影像 Agent 协作
+
+Chen et al. · *npj Digital Medicine* (2026) · [Fig. 1](https://www.nature.com/articles/s41746-026-02994-8/figures/1)
+
+![RadFabric · 影像 Agent 协作的编辑前后局部对照](examples/05-radfabric-maxgraph/edit.gif)
+
+把推理模块的名称和底色改为证据整合，并突出通往最终输出的箭头。
+
+**[查看案例 PDF](examples/05-radfabric-maxgraph/case.pdf)**　[下载 MaxGraph 工程](examples/05-radfabric-maxgraph/editable.maxflow?raw=true)　[案例说明](examples/05-radfabric-maxgraph/)
+
+### 06　SPARK · 病理科研工作流
+
+Trost et al. · *Nature Medicine* (2026) · [Fig. 1](https://www.nature.com/articles/s41591-026-04357-y/figures/1)
+
+![SPARK · 病理科研工作流的编辑前后局部对照](examples/06-spark-maxgraph/edit.gif)
+
+将队列数表头缩短并单独改色。表格中三个研究场景的数值仍来自论文原图。
+
+**[查看案例 PDF](examples/06-spark-maxgraph/case.pdf)**　[下载 MaxGraph 工程](examples/06-spark-maxgraph/editable.maxflow?raw=true)　[案例说明](examples/06-spark-maxgraph/)
+
 ## 图源与许可
 
-三张插图由各论文作者以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。原图链接见各例标题下方，完整署名和改动说明见各示例目录与 PPT 备注。图版已裁边、等比缩放并重建，第一例将渐变箭头转成纯色路径。动图用修改前后的实际渲染结果制作，蓝色选框仅用于标示编辑位置。
+前 3 个 PowerPoint 案例的插图由各论文作者以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。原图链接见各例标题下方，完整署名和改动说明见各示例目录与 PPT 备注。图版已裁边、等比缩放并重建，第一例将渐变箭头转成纯色路径。动图用修改前后的实际渲染结果制作，蓝色选框仅用于标示编辑位置。
 
 ## 运行条件
 
