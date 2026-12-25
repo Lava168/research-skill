@@ -1,6 +1,8 @@
 # 科研插图解构 · 可编辑论文案例
 
-六个科研插图案例，均可下载单页 PowerPoint、查看整图并用输入 PDF 和分区配置复现。每个案例都能单独修改文字和矢量形状，位图可按组件替换。
+每个案例展示一张完整图版。下载单页 PowerPoint 后，可分别编辑文字和矢量形状，替换图片。输入 PDF 和分区配置可用于复现图版。
+
+[下载全部案例（ZIP）](https://github.com/Lava168/research-skill/archive/refs/heads/main.zip) · 解压后打开各案例目录中的 `preview.png` 即可离线看图。
 
 [肿瘤学工具选择](examples/01-oncology/) · [OpenScientist 验证](examples/02-openscientist/) · [SPARK 分组统计](examples/03-spark/)
 [动静态重建](examples/04-flow4dgs/) · [影像智能体协作](examples/05-radfabric/) · [病理科研工作流](examples/06-spark-workflow/)
@@ -9,9 +11,9 @@
 
 Ferber et al. · *Nature Cancer* (2025) · [Fig. 1](https://www.nature.com/articles/s43018-025-00991-6/figures/1)
 
-![肿瘤学智能体的工具选择，改写工具名、切换底色，再单独缩放终端图标。](examples/01-oncology/edit.gif)
+![肿瘤学智能体的工具选择](examples/01-oncology/preview.png)
 
-76 个文本框、124 个矢量形状、16 张图片。改写工具名、切换底色，再单独缩放终端图标。
+76 个文本框、124 个矢量形状、16 张图片。可以改写工具名、切换底色，再单独缩放终端图标。
 
 **[下载 PPTX](examples/01-oncology/editable.pptx?raw=true)**　[查看全图](examples/01-oncology/preview.png)　[输入 PDF](examples/01-oncology/input.pdf)　[解构步骤](examples/01-oncology/)
 
@@ -19,9 +21,9 @@ Ferber et al. · *Nature Cancer* (2025) · [Fig. 1](https://www.nature.com/artic
 
 Roberts et al. · *Nature Medicine* (2026) · [Extended Data Fig. 3](https://www.nature.com/articles/s41591-026-04808-6/figures/8)
 
-![OpenScientist 的验证流程，把 Output 改为“验证结果”，再分别调整背景和对勾的颜色。](examples/02-openscientist/edit.gif)
+![OpenScientist 的验证流程](examples/02-openscientist/preview.png)
 
-95 个文本框、139 个矢量形状。把 Output 改为“验证结果”，再分别调整背景和对勾的颜色。
+95 个文本框、139 个矢量形状。可将 Output 改为“验证结果”，再分别调整背景和对勾的颜色。
 
 **[下载 PPTX](examples/02-openscientist/editable.pptx?raw=true)**　[查看全图](examples/02-openscientist/preview.png)　[输入 PDF](examples/02-openscientist/input.pdf)　[解构步骤](examples/02-openscientist/)
 
@@ -29,9 +31,9 @@ Roberts et al. · *Nature Medicine* (2026) · [Extended Data Fig. 3](https://www
 
 Trost et al. · *Nature Medicine* (2026) · [Fig. 2](https://www.nature.com/articles/s41591-026-04357-y/figures/2)
 
-![SPARK 的分组统计图，换掉两组标签，分别给总数和表头着色，保留原始数值。](examples/03-spark/edit.gif)
+![SPARK 的分组统计图](examples/03-spark/preview.png)
 
-273 个文本框、227 个矢量形状、8 张图片。换掉两组标签，分别给总数和表头着色，保留原始数值。
+273 个文本框、227 个矢量形状、8 张图片。可替换两组标签，分别给总数和表头着色，保留原始数值。
 
 **[下载 PPTX](examples/03-spark/editable.pptx?raw=true)**　[查看全图](examples/03-spark/preview.png)　[输入 PDF](examples/03-spark/input.pdf)　[解构步骤](examples/03-spark/)
 
@@ -39,13 +41,13 @@ Trost et al. · *Nature Medicine* (2026) · [Fig. 2](https://www.nature.com/arti
 
 ## 论文流程图案例
 
-这三例从方法图出发，展示如何调整分区、证据路径和队列表。点开标题查看整图、对象名称和修改步骤。每例提供可编辑的 PowerPoint、矢量 SVG、单页 PDF 和复现配置。动图展示同一区域的修改前后对照。
+这三例从方法图出发，展示如何调整分区、证据路径和队列表。点开标题查看整图、对象名称和修改步骤。每例提供可编辑的 PowerPoint、矢量 SVG、单页 PDF 和复现配置。
 
 ### 04　[Flow4DGS-SLAM · 动静态重建](examples/04-flow4dgs/)
 
 Wang and Lee · *CVPR* (2026) · [Fig. 2](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Flow4DGS-SLAM_Optical_Flow-Guided_4D_Gaussian_Splatting_SLAM_CVPR_2026_paper.pdf)
 
-![Flow4DGS-SLAM · 动静态重建编辑前后](examples/04-flow4dgs/edit.gif)
+![Flow4DGS-SLAM · 动静态重建](examples/04-flow4dgs/preview.png)
 
 137 个文本框、457 个矢量形状。修改动态分区的标题和边框，保持曲线与相邻分区的位置。
 
@@ -55,7 +57,7 @@ Wang and Lee · *CVPR* (2026) · [Fig. 2](https://openaccess.thecvf.com/content/
 
 Chen et al. · *npj Digital Medicine* (2026) · [论文与原图](https://www.nature.com/articles/s41746-026-02994-8/figures/1)
 
-![RadFabric · 影像智能体协作编辑前后](examples/05-radfabric/edit.gif)
+![RadFabric · 影像智能体协作](examples/05-radfabric/preview.png)
 
 20 个文本框、98 个矢量形状。修改推理模块的名称和底色，加粗指向结果的箭头。
 
@@ -65,7 +67,7 @@ Chen et al. · *npj Digital Medicine* (2026) · [论文与原图](https://www.na
 
 Trost et al. · *Nature Medicine* (2026) · [Fig. 1](https://www.nature.com/articles/s41591-026-04357-y/figures/1)
 
-![SPARK · 病理科研工作流编辑前后](examples/06-spark-workflow/edit.gif)
+![SPARK · 病理科研工作流](examples/06-spark-workflow/preview.png)
 
 113 个文本框、233 个矢量形状、6 张独立图片。修改队列表头与底色，核对三个研究场景的队列数仍为 18、18 和 1。
 
@@ -73,7 +75,7 @@ Trost et al. · *Nature Medicine* (2026) · [Fig. 1](https://www.nature.com/arti
 
 ## 图源与许可
 
-前 3 个 PowerPoint 案例的插图由各论文作者以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。原图链接见各例标题下方，完整署名和改动说明见各示例目录与 PPT 备注。图版已裁边、等比缩放并重建，第一例将渐变箭头转成纯色路径。动图用修改前后的实际渲染结果制作，蓝色选框仅用于标示编辑位置。
+前 3 个 PowerPoint 案例的插图由各论文作者以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。原图链接见各例标题下方，完整署名和改动说明见各示例目录与 PPT 备注。图版已裁边、等比缩放并重建，第一例将渐变箭头转成纯色路径。
 
 案例 04 使用自绘场景示意。案例 05 根据论文所述方法独立绘制，原图见期刊。案例 06 的病理图像取自 Trost 等人按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布的图 1，经过裁切和重排。三例的图源、改动及署名见各案例页。
 

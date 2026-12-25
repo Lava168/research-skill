@@ -14,11 +14,9 @@ Wang and Lee · *CVPR* (2026) · [Fig. 2](https://openaccess.thecvf.com/content/
 
 修改动态分区的标题和边框，保持曲线与相邻分区的位置。
 
-![Flow4DGS-SLAM · 动静态重建局部修改前后](edit.gif)
-
 PowerPoint 文件含 137 个文本框、457 个矢量形状。在“选择窗格”中展开分组找到 `d__text_004_Hybrid Dynamic Gaussians`，将文字改为 `Dynamic Gaussian Model`。将该分区的外框改成蓝色并加粗。在选择窗格中单独选中外框，避免移动里面的图形。
 
-动图来自同一份矢量图修改前后的局部渲染。上方整图由本例的 PPTX 渲染得到。可编辑文件保留修改前的内容。文字采用 Arial，缺失的数学符号由兼容字体补齐。
+上方整图由本例的 PPTX 渲染得到。文字采用 Arial，缺失的数学符号由兼容字体补齐。
 
 ## 复现
 
