@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "background": "#FFFFFF",
+  "panels": {
+    "a": {
+      "name": "Image and task",
+      "bbox": [
+        32,
+        92,
+        202,
+        576
+      ]
+    },
+    "b": {
+      "name": "Independent tools",
+      "bbox": [
+        229,
+        92,
+        562,
+        576
+      ]
+    },
+    "c": {
+      "name": "Structured evidence",
+      "bbox": [
+        589,
+        92,
+        926,
+        576
+      ]
+    },
+    "d": {
+      "name": "Synthesis and output",
+      "bbox": [
+        953,
+        92,
+        1318,
+        576
+      ]
+    },
+    "e": {
+      "name": "Training feedback",
+      "bbox": [
+        589,
+        596,
+        1318,
+        685
+      ]
+    }
+  },
+  "images": {},
+  "raster_regions": [],
+  "text": {
+    "baseline_factor": 0.994,
+    "font_map": [
+      {
+        "pattern": ".*",
+        "family": "Arial"
+      }
+    ],
+    "adjustments": []
+  },
+  "speaker_notes": "Chen et al. Interpretable agentic AI system with localized reasoning for radiology. npj Digital Medicine (2026).\nhttps://doi.org/10.1038/s41746-026-02994-8\nIndependent schematic of the evidence flow described in the paper. Does not include the original figure or radiographs."
+}

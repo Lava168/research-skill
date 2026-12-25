@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "background": "#FFFFFF",
+  "panels": {
+    "a": {
+      "name": "Input RGB-D video",
+      "bbox": [
+        48,
+        30,
+        292,
+        402
+      ]
+    },
+    "b": {
+      "name": "Priors",
+      "bbox": [
+        369,
+        30,
+        592,
+        402
+      ]
+    },
+    "c": {
+      "name": "Camera-Induced Motion Decomposition",
+      "bbox": [
+        48,
+        416,
+        593,
+        782
+      ]
+    },
+    "d": {
+      "name": "Hybrid Dynamic Gaussians",
+      "bbox": [
+        684,
+        30,
+        1140,
+        405
+      ]
+    },
+    "e": {
+      "name": "Tracking with Static Gaussians",
+      "bbox": [
+        684,
+        416,
+        1140,
+        782
+      ]
+    },
+    "f": {
+      "name": "Scene Flow Gaussian Propagation",
+      "bbox": [
+        1232,
+        30,
+        1704,
+        405
+      ]
+    },
+    "g": {
+      "name": "Adaptive Gaussian Insertion",
+      "bbox": [
+        1232,
+        416,
+        1704,
+        782
+      ]
+    }
+  },
+  "images": {},
+  "raster_regions": [],
+  "text": {
+    "baseline_factor": 0.994,
+    "font_map": [
+      {
+        "pattern": ".*",
+        "family": "Arial"
+      }
+    ],
+    "adjustments": []
+  },
+  "speaker_notes": "Wang and Lee. Flow4DGS-SLAM. CVPR (2026), Fig. 2.\nhttps://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Flow4DGS-SLAM_Optical_Flow-Guided_4D_Gaussian_Splatting_SLAM_CVPR_2026_paper.pdf\nThe method diagram is redrawn with schematic RGB, depth, optical flow and mask panels. The illustrative frames are not experiment results."
+}

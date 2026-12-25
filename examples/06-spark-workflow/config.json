@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "background": "#FFFFFF",
+  "panels": {
+    "a": {
+      "name": "a · 想法产生到队列验证",
+      "bbox": [
+        25,
+        15,
+        1223,
+        504
+      ]
+    },
+    "b": {
+      "name": "b · 研究人员主动提出想法",
+      "bbox": [
+        1245,
+        15,
+        1576,
+        504
+      ]
+    },
+    "c": {
+      "name": "c · 病理切片与单细胞输入",
+      "bbox": [
+        26,
+        520,
+        1574,
+        1127
+      ]
+    },
+    "d": {
+      "name": "d · 研究场景与队列",
+      "bbox": [
+        25,
+        1130,
+        1576,
+        1403
+      ]
+    }
+  },
+  "images": {},
+  "raster_regions": [],
+  "text": {
+    "baseline_factor": 0.994,
+    "font_map": [
+      {
+        "pattern": ".*",
+        "family": "Arial"
+      }
+    ],
+    "adjustments": []
+  },
+  "speaker_notes": "Trost et al. An agentic framework for autonomous scientific discovery in cancer pathology. Nature Medicine (2026), Fig. 1.\nhttps://doi.org/10.1038/s41591-026-04357-y\n© The Author(s) 2026. CC BY 4.0. https://creativecommons.org/licenses/by/4.0/\nSelected histology panels cropped. Reorganized workflow, icons, legend and cohort table. Values preserved."
+}

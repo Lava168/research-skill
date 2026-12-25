@@ -1,8 +1,9 @@
 # 科研插图解构 · 可编辑论文案例
 
-把论文插图拆成能单独修改的文字、矢量形状和图片。前 3 例展示论文原图和编辑后的 PowerPoint 局部。**下载的 PPT 每份只有一页，保留原图文字，不含演示选框和额外说明。**
+六个科研插图案例，均可下载单页 PowerPoint、查看整图并用输入 PDF 和分区配置复现。每个案例都能单独修改文字和矢量形状，位图可按组件替换。
 
-[查看 3 个 MaxGraph 流程图案例](#maxgraph-流程图案例)
+[肿瘤学工具选择](examples/01-oncology/) · [OpenScientist 验证](examples/02-openscientist/) · [SPARK 分组统计](examples/03-spark/)
+[动静态重建](examples/04-flow4dgs/) · [影像智能体协作](examples/05-radfabric/) · [病理科研工作流](examples/06-spark-workflow/)
 
 ## 01　肿瘤学智能体的工具选择
 
@@ -36,43 +37,45 @@ Trost et al. · *Nature Medicine* (2026) · [Fig. 2](https://www.nature.com/arti
 
 在 PowerPoint 的“选择窗格”中展开分组，或先点选一组，再点组内的文字、形状或图片。SPARK 图中的部分曲线、柱形和网络在原 PDF 里是位图，可作为图片替换。
 
-## MaxGraph 流程图案例
+## 论文流程图案例
 
-每个案例附一段编辑前后对照、一份 PDF 和可在 MaxGraph 打开的 `.maxflow` 工程。图像位置用自绘矢量示意，原论文插图可从来源链接查看。标题、标注和表格统一使用 Arial。
+这三例从方法图出发，展示如何调整分区、证据路径和队列表。点开标题查看整图、对象名称和修改步骤。每例提供可编辑的 PowerPoint、矢量 SVG、单页 PDF 和复现配置。动图展示同一区域的修改前后对照。
 
-### 04　Flow4DGS-SLAM · 动静态重建
+### 04　[Flow4DGS-SLAM · 动静态重建](examples/04-flow4dgs/)
 
 Wang and Lee · *CVPR* (2026) · [Fig. 2](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Flow4DGS-SLAM_Optical_Flow-Guided_4D_Gaussian_Splatting_SLAM_CVPR_2026_paper.pdf)
 
-![Flow4DGS-SLAM · 动静态重建的编辑前后局部对照](examples/04-flow4dgs-maxgraph/edit.gif)
+![Flow4DGS-SLAM · 动静态重建编辑前后](examples/04-flow4dgs/edit.gif)
 
-把动态表达分区换成更短的标题并改用蓝色边框。分区内的示意、曲线和连线保持原位。
+137 个文本框、457 个矢量形状。修改动态分区的标题和边框，保持曲线与相邻分区的位置。
 
-**[查看案例 PDF](examples/04-flow4dgs-maxgraph/case.pdf)**　[下载 MaxGraph 工程](examples/04-flow4dgs-maxgraph/editable.maxflow?raw=true)　[案例说明](examples/04-flow4dgs-maxgraph/)
+**[下载 PPTX](examples/04-flow4dgs/editable.pptx?raw=true)**　[查看全图](examples/04-flow4dgs/preview.png)　[输入 PDF](examples/04-flow4dgs/input.pdf)　[矢量 SVG](examples/04-flow4dgs/editable.svg?raw=true)　[解构步骤](examples/04-flow4dgs/)
 
-### 05　RadFabric · 影像 Agent 协作
+### 05　[RadFabric · 影像智能体协作](examples/05-radfabric/)
 
-Chen et al. · *npj Digital Medicine* (2026) · [Fig. 1](https://www.nature.com/articles/s41746-026-02994-8/figures/1)
+Chen et al. · *npj Digital Medicine* (2026) · [论文与原图](https://www.nature.com/articles/s41746-026-02994-8/figures/1)
 
-![RadFabric · 影像 Agent 协作的编辑前后局部对照](examples/05-radfabric-maxgraph/edit.gif)
+![RadFabric · 影像智能体协作编辑前后](examples/05-radfabric/edit.gif)
 
-把推理模块的名称和底色改为证据整合，并突出通往最终输出的箭头。
+20 个文本框、98 个矢量形状。修改推理模块的名称和底色，加粗指向结果的箭头。
 
-**[查看案例 PDF](examples/05-radfabric-maxgraph/case.pdf)**　[下载 MaxGraph 工程](examples/05-radfabric-maxgraph/editable.maxflow?raw=true)　[案例说明](examples/05-radfabric-maxgraph/)
+**[下载 PPTX](examples/05-radfabric/editable.pptx?raw=true)**　[查看全图](examples/05-radfabric/preview.png)　[输入 PDF](examples/05-radfabric/input.pdf)　[矢量 SVG](examples/05-radfabric/editable.svg?raw=true)　[解构步骤](examples/05-radfabric/)
 
-### 06　SPARK · 病理科研工作流
+### 06　[SPARK · 病理科研工作流](examples/06-spark-workflow/)
 
 Trost et al. · *Nature Medicine* (2026) · [Fig. 1](https://www.nature.com/articles/s41591-026-04357-y/figures/1)
 
-![SPARK · 病理科研工作流的编辑前后局部对照](examples/06-spark-maxgraph/edit.gif)
+![SPARK · 病理科研工作流编辑前后](examples/06-spark-workflow/edit.gif)
 
-将队列数表头缩短并单独改色。表格中三个研究场景的数值仍来自论文原图。
+113 个文本框、233 个矢量形状、6 张独立图片。修改队列表头与底色，核对三个研究场景的队列数仍为 18、18 和 1。
 
-**[查看案例 PDF](examples/06-spark-maxgraph/case.pdf)**　[下载 MaxGraph 工程](examples/06-spark-maxgraph/editable.maxflow?raw=true)　[案例说明](examples/06-spark-maxgraph/)
+**[下载 PPTX](examples/06-spark-workflow/editable.pptx?raw=true)**　[查看全图](examples/06-spark-workflow/preview.png)　[输入 PDF](examples/06-spark-workflow/input.pdf)　[矢量 SVG](examples/06-spark-workflow/editable.svg?raw=true)　[解构步骤](examples/06-spark-workflow/)
 
 ## 图源与许可
 
 前 3 个 PowerPoint 案例的插图由各论文作者以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布。原图链接见各例标题下方，完整署名和改动说明见各示例目录与 PPT 备注。图版已裁边、等比缩放并重建，第一例将渐变箭头转成纯色路径。动图用修改前后的实际渲染结果制作，蓝色选框仅用于标示编辑位置。
+
+案例 04 使用自绘场景示意。案例 05 根据论文所述方法独立绘制，原图见期刊。案例 06 的病理图像取自 Trost 等人按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布的图 1，经过裁切和重排。三例的图源、改动及署名见各案例页。
 
 ## 运行条件
 
